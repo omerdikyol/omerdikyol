@@ -5,12 +5,12 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;fill:#57606a}
 @media (prefers-color-scheme:dark){text{fill:#8b949e} .big{fill:#e6edf3} .rule{stroke:#30363d}}
 </style>
 <clipPath id="r"><rect x="20" y="14" width="840" height="12" rx="6"/></clipPath><g clip-path="url(#r)">
-<rect x="20.0" y="14" width="208.0" height="12" fill="#e5484d"/>
-<rect x="228.0" y="14" width="184.6" height="12" fill="#f76b15"/>
-<rect x="412.6" y="14" width="149.9" height="12" fill="#f5d90a"/>
-<rect x="562.5" y="14" width="124.0" height="12" fill="#30a46c"/>
-<rect x="686.6" y="14" width="118.9" height="12" fill="#3e63dd"/>
-<rect x="805.5" y="14" width="54.5" height="12" fill="#8e4ec6"/>
+<rect x="20.0" y="14" width="207.1" height="12" fill="#e5484d"/>
+<rect x="227.1" y="14" width="183.8" height="12" fill="#f76b15"/>
+<rect x="410.9" y="14" width="149.2" height="12" fill="#f5d90a"/>
+<rect x="560.2" y="14" width="127.2" height="12" fill="#30a46c"/>
+<rect x="687.4" y="14" width="118.3" height="12" fill="#3e63dd"/>
+<rect x="805.7" y="14" width="54.3" height="12" fill="#8e4ec6"/>
 </g>
 <circle cx="25" cy="56" r="5" fill="#e5484d"/>
 <text class="big" x="36" y="60" font-size="13">Python</text>
